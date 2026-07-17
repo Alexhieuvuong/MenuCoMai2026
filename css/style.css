@@ -776,11 +776,7 @@ footer {
 }
 
 .must-try-inline {
-    height: 0.9rem;
-    width: auto;
     display: inline;
-    vertical-align: middle;
-    margin-top: -0.2rem;
 }
 
 /* Must Try Badge for Best Seller Items */
@@ -805,11 +801,13 @@ footer {
     filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.12));
 }
 
-/* small inline "like" heart next to dish names — square, space-saving */
+/* small inline "like" heart next to dish names — square, space-saving.
+   The heart glyph is bottom-weighted inside its SVG viewBox, so it needs a
+   small positive vertical-align (not middle/negative) to sit on the line. */
 .must-try-inline {
     height: 1.1rem;
     width: 1.1rem;
-    vertical-align: -0.15em;
+    vertical-align: 0.08em;
     margin-left: 0.3rem;
 }
 
