@@ -33,28 +33,23 @@ ship. The `#best-seller` Mì Cay banner is hand-authored and is not generated.
 |------|---------|
 | `index.html` | The site — header, hero, sticky tab nav, all menu sections, modals. The Best Seller section embeds the Mì Cay banner. |
 | `css/style.css` | Main site styles (layout, nav, menu grids, modals, responsive). |
-| `css/micay-banner.css` | **Generated** — `Banner.css` scoped under `#best-seller` plus integration overrides (see below). |
+| `css/micay-banner.css` | Banner styles, scoped under `#best-seller` (see below). Edit directly. |
 | `js/main.js` | Site behavior: scroll-spy/active tab, price toggles, modals, auto-hide nav. |
 | `js/micay-banner.js` | Page-synced controller for the embedded banner (assembly, dish reveal, fades). |
 | `data/menu.json` | **Menu source of truth** — every section, card, item & price. Edit this, then `npm run build-menu`. |
 | `build-menu.js` | Renders `data/menu.json` into `index.html` between the `MENU:START` / `MENU:END` markers. |
 | `images/` | Menu/product photos and icons. Only `*.webp` (and SVGs) are tracked & served. |
 | `uploads/` | Banner ingredient/dish art. Only `*.webp` tracked & served. |
-| `design-source/` | **Design source only** — the original standalone banner (`Banner.html/.css/.js`) and the `image-slot.js` web component. Not loaded by the site. |
 | `ideas/` | Saved design alternatives not currently shipped. |
 | `backups/` | Snapshots of earlier `index.html`/CSS versions. |
 
 ## Banner CSS: source of truth
 
-The banner's design source is `design-source/Banner.css`. The version the
-site actually uses is `css/micay-banner.css`, which is that file **scoped under
-`#best-seller`** (global resets / `html,body` / noise-grain stripped) with
-full-bleed and behavior overrides appended. **`css/micay-banner.css` is the source
-of truth for the live site** — edit it directly.
-
-> Editing `design-source/Banner.css` does **not** reach the site. Treat
-> `design-source/` as a read-only design reference and make live changes in
-> `css/micay-banner.css` to avoid drift.
+`css/micay-banner.css` is the **only** source for the live banner's styles — edit
+it directly. It started as the standalone banner draft's `Banner.css`, scoped under
+`#best-seller` (global resets / `html,body` / noise-grain stripped) with full-bleed and
+behavior overrides appended. The standalone draft (`design-source/`) was removed on
+2026-12-02; it is still in git history if ever needed.
 
 ## Images
 
