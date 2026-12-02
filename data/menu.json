@@ -74,45 +74,6 @@
       ]
     },
     {
-      "id": "sua-chua",
-      "title": "Sữa Chua",
-      "cards": [
-        {
-          "title": "Sữa Chua Cô Mai",
-          "image": "images/SuaChuaTrang.webp",
-          "items": [
-            { "name": "Sữa Chua Trắng", "price": "8.000đ", "recommended": true },
-            { "name": "Sữa Chua Nếp Cẩm", "price": "10.000đ", "recommended": true },
-            { "name": "Thạch Dừa", "price": "6.000đ", "recommended": true },
-            { "name": "Sữa Tươi", "price": "12.000đ" },
-            { "name": "Sữa Tươi 1 Lít", "price": "35.000đ" }
-          ]
-        },
-        {
-          "title": "Sữa Chua Dẻo",
-          "image": "images/Sua-chua-deo.webp",
-          "items": [
-            { "name": "Sữa Chua Dẻo Thường", "price": "25.000đ" },
-            { "name": "Sữa Chua Dẻo Cacao", "price": "25.000đ", "recommended": true },
-            { "name": "Sữa Chua Dẻo Sốt Xoài", "price": "25.000đ" },
-            { "name": "Sữa Chua Dẻo Việt Quất", "price": "25.000đ" },
-            { "name": "Sữa Chua Dẻo Trà Xanh", "price": "25.000đ" },
-            { "name": "Sữa Chua Dẻo Dâu Tây", "price": "25.000đ" },
-            { "name": "Sữa Chua Dẻo Chanh Leo", "price": "25.000đ" }
-          ]
-        },
-        {
-          "title": "Caramen",
-          "image": "images/Banh-Flan-2.webp",
-          "items": [
-            { "name": "Caramen 1 Hộp", "price": "8.000đ", "recommended": true },
-            { "name": "Caramen 10 Hộp", "price": "80.000đ" },
-            { "name": "Caramen Đám Cưới", "price": "Liên Hệ" }
-          ]
-        }
-      ]
-    },
-    {
       "id": "anvat",
       "title": "Ăn Vặt",
       "cards": [
@@ -168,6 +129,45 @@
             { "name": "Kem Ốc Quế", "price": "Theo loại", "todo": "OWNER: điền giá thật" },
             { "name": "Kem Tràng Tiền", "price": "Theo loại", "todo": "OWNER: điền giá thật" },
             { "name": "Kem Cá Hàn Quốc", "price": "Theo loại", "todo": "OWNER: điền giá thật" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sua-chua",
+      "title": "Sữa Chua",
+      "cards": [
+        {
+          "title": "Sữa Chua Cô Mai",
+          "image": "images/SuaChuaTrang.webp",
+          "items": [
+            { "name": "Sữa Chua Trắng", "price": "8.000đ", "recommended": true },
+            { "name": "Sữa Chua Nếp Cẩm", "price": "10.000đ", "recommended": true },
+            { "name": "Thạch Dừa", "price": "6.000đ", "recommended": true },
+            { "name": "Sữa Tươi", "price": "12.000đ" },
+            { "name": "Sữa Tươi 1 Lít", "price": "35.000đ" }
+          ]
+        },
+        {
+          "title": "Sữa Chua Dẻo",
+          "image": "images/Sua-chua-deo.webp",
+          "items": [
+            { "name": "Sữa Chua Dẻo Thường", "price": "25.000đ" },
+            { "name": "Sữa Chua Dẻo Cacao", "price": "25.000đ", "recommended": true },
+            { "name": "Sữa Chua Dẻo Sốt Xoài", "price": "25.000đ" },
+            { "name": "Sữa Chua Dẻo Việt Quất", "price": "25.000đ" },
+            { "name": "Sữa Chua Dẻo Trà Xanh", "price": "25.000đ" },
+            { "name": "Sữa Chua Dẻo Dâu Tây", "price": "25.000đ" },
+            { "name": "Sữa Chua Dẻo Chanh Leo", "price": "25.000đ" }
+          ]
+        },
+        {
+          "title": "Caramen",
+          "image": "images/Banh-Flan-2.webp",
+          "items": [
+            { "name": "Caramen 1 Hộp", "price": "8.000đ", "recommended": true },
+            { "name": "Caramen 10 Hộp", "price": "80.000đ" },
+            { "name": "Caramen Đám Cưới", "price": "Liên Hệ" }
           ]
         }
       ]
